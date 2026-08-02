@@ -1,6 +1,4 @@
-# GPIO
-
-## GPIO模式
+# GPIO模式
 
 |   模式名称   |   性质   |                        特征                        |
 | :----------: | :------: | :------------------------------------------------: |
@@ -13,7 +11,7 @@
 | 复用开漏输出 | 数字输出 |    由片上外设控制，高电平为高阻态，低电平接VSS     |
 | 复用推挽输出 | 数字输出 |      由片上外设控制，高电平接VDD，低电平接VSS      |
 
-## GPIO基本函数
+# GPIO基本函数
 
 ```C
 void GPIO_DeInit(GPIO_TypeDef* GPIOx);  
@@ -80,7 +78,7 @@ void GPIO_EXTILineConfig(uint8_t GPIO_PortSource, uint8_t GPIO_PinSource);
 void GPIO_ETH_MediaInterfaceConfig(uint32_t GPIO_ETH_MediaInterface);  //与以太网有关
 ```
 
-## GPIO初始化
+# GPIO初始化
 
 ```c
 RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOA,ENABLE);  //开始时钟
@@ -93,7 +91,7 @@ GPIO_Init(GPIOA,&GPIO_InitStructure);
 	
 ```
 
-## LED驱动函数
+# LED驱动函数
 
 ```c
 LED.c 
@@ -160,7 +158,7 @@ void LED2_turn(void)
 
 ```
 
-## 蜂鸣器驱动函数
+# 蜂鸣器驱动函数
 
 ```C
 buzzer.c
